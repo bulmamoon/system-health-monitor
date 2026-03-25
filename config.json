@@ -1,0 +1,11 @@
+{
+  "thresholds": {
+    "cpu_percent": 85.0,
+    "ram_percent": 80.0,
+    "disk_percent": 90.0,
+    "swap_percent": 70.0
+  },
+  "monitor_interval_seconds": 5,
+  "monitor_duration_seconds": 30,
+  "top_process_count": 5
+}
